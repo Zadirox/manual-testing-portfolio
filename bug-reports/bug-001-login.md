@@ -6,7 +6,7 @@
 **Приоритет:** Low
 
 **Окружение:**
-- Браузер: Google Chrome 120.0
+- Браузер: Google Chrome 143.0
 - ОС: Windows 10
 - Сайт: saucedemo.com
 
